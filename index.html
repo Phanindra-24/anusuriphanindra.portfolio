@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="scroll" style="background-color: black;">
+
+<!-- nav bar -->
+  <nav>
+        <div class="profile">
+            <i class="fa-solid fa-circle-user"></i>
+             <span><b>Anusuri Phanindra</b></span>
+        </div>
+        <ol class="links">
+            <li class="name">
+                <i class="fa-solid fa-house"></i>
+                <span>Home</span>
+            </li>
+            <li class="name">
+                <i class="fa-solid fa-circle-info"></i>
+               <span class="name">About</span>
+            </li>
+            <li class="name">Skills</li>
+            <li class="name">Education</li>
+            <li class="name">Projects</li>
+            <li>
+                 <button
+                type="button"
+                class="btn btn-outline-secondary btn-lg px-4">
+                <i class="fa-solid fa-address-book"></i>Contact
+              </button>
+            </li>
+        </ol>
+         <div class="menu">
+            <a href="#offCanvas">
+                <i class="fa-solid fa-bars"></i>
+            </a>
+        </div>
+        <div class="offCanvas" id="offCanvas">
+            <a href="#" style="float: right;">
+                <i class="fa-solid fa-x"></i>
+            </a>
+            <ol class="offCanvas-links">
+              <li>
+                <i class="fa-solid fa-house"></i>
+                <span><b>Home</b></span>
+              </li>
+              <li>
+                <i class="fa-solid fa-circle-info"></i>
+               <span><b>About</b></span>
+              </li>
+              <li><b>Skills</b></li>
+              <li><b>Resume</b></li>
+              <li>
+                <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+              <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">
+               <i class="fa-solid fa-address-book"></i> Contact
+              </button>
+            </li>
+         </ol>
+        </div>
+  </nav>
+
+<!--Hero Section-->
+    <div class="container col-xxl-8 px-4 py-5" >
+        <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+          <div class="col-10 col-sm-8 col-lg-6">
+            <img
+              src="./assets/hero section img.png"
+              class="d-block mx-lg-auto img-fluid"
+              alt="Bootstrap Themes"
+              width="600"
+              height="200"
+              loading="lazy"
+            />
+          </div>
+          <div style="color: white;" class="col-lg-6">
+            <div class="h-im">
+                <h1 class="display-5 fw-bold lh-1 mb-3">
+                  Hello,I'm
+                </h1>
+            </div>
+            <h1 style="color: aqua;"><b>Phanindra</b></h1>
+            <h2>Java Full Stack Developer</h2>
+            <p class="lead">
+              Motivated and detail-oriented engineering graduate with a strong foundation in full stack development with Java and AI Seeking to leverage academic knowledge and internship experience to contribute in building innovative technology solutions.
+            </p>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+              <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">
+                HireMe
+              </button>
+              <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">
+                My Works<i class="fa-solid fa-briefcase"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+    </div>
+
+<!--About Section and Hero Section-->
+    <div class="container col-xxl-8 px-4 py-5" >
+        <div class="d-lg-flex align-items-center g-5 py-5">
+          <div class="col-10 col-sm-8 col-lg-6">
+            <img
+              src="./assets/about section img.png"
+              class="d-block mx-lg-auto img-fluid"
+              alt="Bootstrap Themes"
+              width="600"
+              height="200"
+              loading="lazy"
+            />
+          </div>
+          <div style="color: white;" class="col-lg-6">
+           <h1 class="display-5 fw-bold lh-1 mb-3">
+              About Me
+           </h1>
+            <p class="lead">
+              <ul>
+                <h5 class="about-adj"><i>I’m a full stack developer who blends creativity with technology to build impactful solutions.</h5></i><br>
+                <div class="about-list-adj" >
+                <li><b>Name</b> :Anusuri Phanindra</li><br>
+                <li><b>Date of Birth</b> :February 09, 2004</li><br>
+                <li><b>Address</b> :Visakhapatnam, Andhra Pradesh</li><br>
+                <li><b>PIN Code</b> :530017</li><br>
+                <li><b>Email</b> :anusuriphanindra@gmail.com</li><br>
+                <li><b>Phone</b> :8374382795</li>
+                </div>
+              </ul>
+            </p>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+              <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">
+                Resume
+              </button>
+            </div>
+          </div>
+        </div>
+    </div>
+
+<!--Features Section-->
+    <div class="container px-4 py-5" id="featured-3">
+        <div style="color: white;" class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+          <div class="feature col">
+            <div>
+             <i class="fa-solid fa-wrench fs-2 mb-3"></i>
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#collection"></use>
+              </svg>
+            </div>
+            <h3 class="fs-3">Scalable Solutions</h3>
+            <p>
+             I build responsive and scalable web applications tailored to provide seamless user experiences across all devices and platforms.
+            </p>
+              <svg class="bi" aria-hidden="true">
+                <use xlink:href="#chevron-right"></use>
+              </svg>
+          </div>
+          <div class="feature col">
+            <div>
+              <i class="fa-solid fa-shield-halved fs-2 mb-3"></i>
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#people-circle"></use>
+              </svg>
+            </div>
+            <h3 class="fs-3">Clean and Efficient Code</h3>
+            <p>
+             I focus on writing efficient, maintainable, and well-documented code, ensuring high performance and reliability.
+            </p>
+              <svg class="bi" aria-hidden="true">
+                <use xlink:href="#chevron-right"></use>
+              </svg>
+          </div>
+          <div class="feature col">
+            <div>
+             <i class="fa-solid fa-lightbulb fs-2 mb-3"></i>
+              <svg class="bi" width="1em" height="1em" aria-hidden="true">
+                <use xlink:href="#toggles2"></use>
+              </svg>
+            </div>
+            <h3 class="fs-2">Innovative Ideas</h3>
+            <p>
+              I bring creativity and innovation to every project, developing user-centric features that push the boundaries of web applications.
+            </p>
+              <svg class="bi" aria-hidden="true">
+                <use xlink:href="#chevron-right"></use>
+              </svg>
+          </div>
+        </div>
+    </div>
+    
+<!-- My Skills -->
+ <div style="text-align: center; color: white;" class="main  px-4 py-5">
+    <h1><b>My Skills</b></h1>
+    <p><h6>Mastering the full spectrum of web technologies, I seamlessly integrate front-end and back-end development to create cohesive, high-performing applications that deliver exceptional user experiences and meet diverse business needs.</h6></p>
+</div>
+
+<!-- List -1 -->
+<div class="pro-full-be">
+ <div style="color: white;">
+    <h5>Core Java</h5>
+ </div>   
+ <div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 95%">95%</div>
+</div>
+
+<div style="color: white;">
+    <h5>Advance Java</h5>
+ </div>   
+ <div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 90%">90%</div>
+</div>
+
+<div style="color: white;">
+    <h5>Spring Boot</h5>
+ </div>   
+<div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 95%">95%</div>
+</div>
+
+<div style="color: white;">
+    <h5>REST API</h5>
+ </div>   
+ <div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 90%">90%</div>
+</div>
+
+<div style="color: white;">
+    <h5>Micro Services</h5>
+ </div>   
+ <div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 90%">90%</div>
+</div>
+
+<div style="color: white;">
+    <h5>My SQL</h5>
+ </div>   
+ <div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 95%">95%</div>
+</div>
+</div>
+
+<!--List -2 -->
+<div class="pro-full-fe">
+ <div style="color: white;">
+    <h5>HTML</h5>
+ </div>   
+ <div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 95%">95%</div>
+</div>
+
+<div style="color: white;">
+    <h5>CSS</h5>
+ </div>   
+<div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 90%">90%</div>
+</div>
+
+<div style="color: white;">
+    <h5>BootStrap</h5>
+ </div>   
+ <div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 95%">95%</div>
+</div>
+
+<div style="color: white;">
+    <h5>JavaScript</h5>
+ </div>   
+<div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 90%">90%</div>
+</div>
+
+<div style="color: white;">
+    <h5>Node</h5>
+ </div>   
+ <div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 90%">90%</div>
+</div>
+
+<div style="color: white;">
+    <h5>React JS</h5>
+ </div>   
+<div class="progress" role="progressbar" aria-label="Info example" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+  <div class="progress-bar text-bg-info" style="width: 90%">90%</div>
+</div>
+</div>
+
+<!-- Education Section-->
+ <div class="edu-adj">
+<div style="text-align: center; color: white;" class="main  px-4 py-5">
+    <h1><b>Education</b></h1>
+    <p><h6>Combining hands-on experience with a solid educational background, I deliver innovative, scalable solutions in full-stack development.</h6></p>
+</div>
+
+<!-- Education List -->
+ <div class="edu-list">
+<div class="row row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <div class="card-body" style="background-color: black; color: white;">
+        <h5 class="card-title">2025(Java Full Stack Training)</h5>
+        <h5 class="card-title">Codegnan IT Solutions</h5>
+        <p class="card-text">I am a passionate Java Full Stack Developer with a strong foundation in both backend and frontend development. My expertise includes Java, Spring Boot, Hibernate, and RESTful API development for building robust server-side applications. On the frontend, I work with HTML, CSS, JavaScript, and frameworks to create responsive and user-friendly interfaces.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-body" style="background-color: black; color: white;">
+        <h5 class="card-title">2021-2025(Electronics Communication and Engineering)</h5>
+        <h5 class="card-title">Dr Lankapalli Bullaya College of Engineering</h5>
+        <p class="card-text">I have completed my Bachelor of Technology (B.Tech) in Electronics and Communication Engineering. During my studies, I developed a strong understanding of core subjects such as digital electronics, communication systems, microprocessors, and signal processing.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-body" style="background-color: black; color: white;">
+        <h5 class="card-title">2019-2021</h5>
+        <h5 class="card-title">Narayana Junior College</h5>
+        <p class="card-text">I completed my Intermediate education in the MPC stream (Mathematics, Physics, and Chemistry). This academic foundation strengthened my understanding of logical reasoning. It helped me build problem-solving skills and a disciplined approach to learning, which continue to support my journey in engineering and software development.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-body" style="background-color: black; color: white;">
+        <h5 class="card-title">2019(CBSE)</h5>
+        <h5 class="card-title">Dr KKR's Gowtham International School</h5>
+        <p class="card-text">I completed my schooling through the CBSE (Central Board of Secondary Education) curriculum. During this period, I developed a strong foundation essential skills such as discipline, time management, and effective communication.My schooling played a key role in shaping my learning habits and building a structured approach toward academics and problem-solving.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+ </div>
+
+<!-- Download Resume-->
+<div class="down">
+  <button type="button" class="btn btn-primary btn-lg px-4 me-md-2">
+                Resume<i class="fa-solid fa-download"></i>
+              </button>
+</div>
+
+<!-- Projects -->
+ <div>
+ <div style="text-align: center; color: white;" class="main  px-4 py-5">
+    <h1><b>Projects</b></h1>
+    <p><h6>Building seamless digital experiences through robust full stack development.</h6></p>
+</div>
+
+<!-- Card Group -->
+<div class="pro-card">
+<div class="card-group">
+  <div class="card" style="background-color: black; color: white;">
+    <img src="./assets/Garage-Management-Softwrae.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title" style="color: aqua;">Car Garage Application</h5>
+      <p class="card-text">This project is a web-based application designed to manage daily operations of a car garage efficiently.It is built using Servlets and JSP for dynamic web pages and JDBC for database connectivity.The system allows managing customers, vehicles, services, and billing records.</p>
+    </div>
+  </div>
+  <div class="card" style="background-color: black; color: white;">
+    <img src="./assets/car rest.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title" style="color: aqua;">Car Management REST Application</h5>
+      <p class="card-text">This project is a RESTful API designed to handle garage operations with scalable backend architecture.It provides endpoints for managing vehicles, customers, services, and work orders.
+      Built using Java and REST principles.</p>
+    </div>
+  </div>
+  <div class="card" style="background-color: black; color: white;">
+    <img src="./assets/vege bootstrap.png" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title" style="color: aqua;">Picked Vegetables Application</h5>
+      <p class="card-text">This project is a responsive web application for selling fresh vegetables online.
+        It is developed using Bootstrap to ensure a modern and mobile-friendly user interface.
+        The application displays products, pricing, and categories in an organized layout.</p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- Contact Me -->
+ <div class="con-adj">
+ <div style="text-align: center; color: white;" class="main  px-4 py-5">
+    <h1><b>Contact Me</b></h1>
+    <p><h6>Drop a message using the form below, or reach me by phone from 9:00 am. to 8:00 pm., Monday to Friday. Can’t wait to hear from you!</h6></p>
+</div>
+</div>
+
+<!-- Sign In -->
+ <div class="container-fluid bg-black text-white">
+  <footer class="py-5">
+    <div class="row">
+      
+<!-- Section -->
+      <div class="sec col-6 col-md-4 mb-4">
+      <h1>
+        <ul class="nav flex-column">
+          <li class="nav-item mb-4">
+            <a href="#" class="nav-link p-0 text-white"><i class="fa-solid fa-location-dot"></i>Address</a>
+            <h6 class="address">Visakhapatnam</h6>
+          </li>
+          <li class="nav-item mb-4">
+            <a href="#" class="nav-link p-0 text-white"><i class="fa-solid fa-envelope"></i>Email</a>
+            <h6 class="address">anusuriphanindra@gmail.com</h6>
+          </li>
+          <li class="nav-item mb-4">
+            <a href="#" class="nav-link p-0 text-white"><i class="fa-solid fa-phone"></i>Phone</a>
+            <h6 class="address">83734382795</h6>
+          </li>
+          <li class="nav-item mb-4">
+            <a href="#" class="nav-link p-0 text-white"><i class="fa-brands fa-linkedin"></i>Linkedin</a>
+            <h6 class="address">anusuri-phanindra</h6>
+          </li>
+        </ul>
+      </h1>
+      </div>
+
+<!-- Form -->
+ <div>
+      <div class=" form col-md-5 offset-md-1 mb-3">
+        <form>
+          <h5>Enter Your Email</h5>
+          <div class="d-flex flex-column flex-sm-row w-100 gap-2">
+            <input
+              id="newsletter1"
+              type="email"
+              class="form-control"
+              placeholder="Email address"
+            />
+          <div class="sub">
+              <button class="btn btn-primary" type="button">
+                Sumbit
+              </button>
+         </div>
+          </div>
+        </form>
+      </div>
+ </div>
+
+<!-- Footer -->
+    <div class="bg-dark text-secondary px-4 py-5 text-center">
+        <div class="py-5" style="color: white;">
+          <h1 class="display-5 fw-bold text-white">Dedicated Full Stack Developer</h1>
+          <div class="col-lg-6 mx-auto">
+            <p class="fs-5 mb-4">
+              Java Full Stack Developer with experience building REST APIs using Spring Boot and web applications using Servlets, JSP, and MySQL.
+              Skilled in CRUD operations, database-driven systems, and API testing using Postman.</p>
+              <!-- Icons -->
+            <div class="foot">
+              <i class="fa-brands fa-github" style="color: white;"></i>
+              <i class="fa-brands fa-linkedin" style="color: white;"></i>
+              <i class="fa-brands fa-instagram" style="color: white;"></i>
+              <i class="fa-brands fa-facebook" style="color: white;"></i>
+            </div>  
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   </footer>
+   </div> 
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+   <script src="https://kit.fontawesome.com/7ce0556cea.js" crossorigin="anonymous"></script>
+</body>
+</html>
